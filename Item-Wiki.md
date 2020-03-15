@@ -44,8 +44,8 @@ bonus:
 ### **ITEMS**:
 - You can add items to this list, which will generate randomly in the chests within your arena.
 - Supports items, stack size, names, lore, enchants, and chance  
---**ITEM** - Items must be minecraft data namespaced ids  [**HERE**](https://minecraft.gamepedia.com/Bedrock_Edition_data_values) 
---**STACK SIZE** - This will be the amount in each stack  
+--**ITEM** - Items must be minecraft data namespaced ids. [**HERE**](https://minecraft.gamepedia.com/Bedrock_Edition_data_values)<br> 
+--**STACK SIZE** - This will be the amount in each stack.<br> 
 --**NAME** - Supports color codes. Use underscores for spaces.  
 --**LORE** - Supports color codes. Use underscores for spaces. Use colons to separate new lines of lore.   
 --**ENCHANTS** - You can use Minecraft enchantment namespaces here you can also add the level of the enchantment.`enchant:sharpness:2`  
@@ -57,4 +57,20 @@ bonus:
 - DIAMOND_SWORD 1 name:&3Mr_Sharpy lore:&7Super_sharp_sword:&7Be_very_careful enchant:sharpness:2 x:2
 - DIAMOND_SWORD 1
 - DIAMOND_PICKAXE 1
+```
+
+### **BONUS**:
+- Same as the items section, except will generate randomly in chests, trapped chests, shulker boxes and barrels.  
+
+### **POTIONS** (as items):
+- You can add potions to your item list, they are done in this fashion:
+```
+POTION:POTION_EFFECT_TYPE
+```
+--**POTION**: You can use **POTION**, **SPLASH_POTION** or **LINGERING_POTION**<br>
+--**POTION_EFFECT_TYPE**: [**Minecraft Potion Effects Ids**](https://minecraft.gamepedia.com/Potion#Bedrock_Edition)   
+**EXAMPLES:**
+```yaml
+  - "POTION:22 1 x:2"
+  - "SPLASH_POTION:24 1 x:2"
 ```
