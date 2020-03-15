@@ -7,5 +7,5 @@ Welcome to the HungerGames wiki! Here you can find all the info you need to setu
 3. Then set up arena in game, checkout [Arena Wiki](https://github.com/Extollite/HungerGames/wiki/Arena-Wiki) to learn how.
 
 ## Commands
-Commands Wiki
+[Commands Wiki](https://github.com/Extollite/HungerGames/wiki/Commands-Wiki)
 
