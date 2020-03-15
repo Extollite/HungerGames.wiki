@@ -1,4 +1,3 @@
-[**HOME**](https://bitbucket.org/ShaneBeeStudios/hungergames/wiki/Home)
 # COMMANDS
 
 ## Base Commands
