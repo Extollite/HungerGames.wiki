@@ -5,18 +5,18 @@
 1) Build your arena to your liking, decorate it, make it nice.   
 2) Place some chests around your arena (These chests will randomly fill up when the game starts)   
 2b) If you so choose, you can place bonus chests around your arena. These chests have a separate loot table which you can add special items. Bonus chests are trapped chests, shulker boxes and barrels.   
-3) Run the command `/hg wand` to give yourself the selector wand   
+3) Run the command `/hga wand` to give yourself the selector wand   
 4) Right click holding the wand, on the top block in the corner of your arena   
 5) Left click holding the wand, on the opposing corner of your arena at the lowest point (a few blocks below the ground is ok)   
-6) Run the create command `/hg create <arena name> <min-players> <max-players> <time=seconds>`:   
+6) Run the create command `/hga create <arena name> <min-players> <max-players> <time=seconds>`:   
     - **Arena Name**: The name of your arena     
     - **Min-Players**: The minimum amount of players that are needed for a game to start (Probably best to do more than 2)   
     - **Max-Players**: The maximum amount of players that can play in one game   
     - **Time**: The time in seconds an game will last for (Game ends when either 1 player is left, or time runs up)     
 7) ARENA is now created... time to make some spawn points   
-8) Walk around your arena and stand in a position you would like the players to spawn at and enter `/hg addspawn`, you will have to set a minimum amount of spawns that is greater than or equal to the max-players you entered.   
-9) Last step. Find a place where you want your arena's "lobby" to be. On a wall, place sign horizontally. Whilst looking at the sign (and standing in front of it), type `/hg setlobbywall <arena name>` and this will create your starting point.    
-10) Go stand somewhere where you would like your players to spawn once they leave the game and run `/hg setexit`   
+8) Walk around your arena and stand in a position you would like the players to spawn at and enter `/hga addspawn`, you will have to set a minimum amount of spawns that is greater than or equal to the max-players you entered.   
+9) Last step. Find a place where you want your arena's "lobby" to be. On a wall, place sign horizontally. Whilst looking at the sign (and standing in front of it), type `/hga setsign <arena name>` and this will create your starting point.    
+10) Go stand somewhere where you would like your players to spawn once they leave the game and run `/hga setexit`   
 
 You're all done, **congrats** you just created your first arena.
 
