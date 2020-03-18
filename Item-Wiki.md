@@ -60,7 +60,7 @@ bonus:
 ```
 
 ### **BONUS**:
-- Same as the items section, except will generate randomly in chests, trapped chests, shulker boxes and barrels.  
+- Same as the items section, except will generate randomly in trapped chests, shulker boxes and barrels.  
 
 ### **POTIONS** (as items):
 - You can add potions to your item list, they are done in this fashion:
