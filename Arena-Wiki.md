@@ -47,7 +47,7 @@ arenas:
       level: "world"
       x: 50
       y: 79
-      z: -63    lobbysign: world:3:72:29
+      z: -63
     # The spawn points for your arena (Only change whilst server is stopped)
     spawns:
       "1s":
@@ -95,4 +95,58 @@ arenas:
     - GRASS_BLOCK 1
     - STONE 1
     - DIRT 1
+   # You can make plugin to create chests in random locations at round beginning.
+   random-chests:
+      # disabled by default
+      enabled: false
+      # plugin will random chest number between min and max value
+      # max number of created chests
+      max-chests: 10
+      # min number of created chests
+      min-chests: 4
+      # % chance to spawn barrel which will contain bonus items.
+      bonusChance: 20
+      # chest locations added with /hga addchest
+      locations:
+        "1s":
+          x: 58
+          y: 79
+          z: -55
+        "2s":
+          x: 68
+          y: 78
+          z: -58
+        "3s":
+          x: 66
+          y: 79
+          z: -53
+        "4s":
+          x: 67
+          y: 79
+          z: -52
+        "5s":
+          x: 64
+          y: 79
+          z: -52
+        "6s":
+          x: 66
+          y: 79
+          z: -50
+        "7s":
+          x: 74
+          y: 78
+          z: -50
+        "8s":
+          x: 70
+          y: 79
+          z: -48
+        "9s":
+          x: 60
+          y: 79
+          z: -52
+        "10s":
+          x: 60
+          y: 79
+          z: -50
+
 ```
