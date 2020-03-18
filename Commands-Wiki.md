@@ -91,7 +91,8 @@ Used to enable a random chest spawning to your arena. Plugin will choose random 
 
 ### AddChest:
 `/hga addchest`  
-Used to add a new chest spawn point.      
+Used to add a new chest spawn point.
+As spawn point it will take block you looking at while executing command.      
 **Permission**: `hg.admin.command.addchest`  
 **Default**: OP
 
