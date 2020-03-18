@@ -83,6 +83,18 @@ The minimum number of spawns must be greater than or equal to the max-players yo
 **Permission**: `hg.admin.command.addspawn`  
 **Default**: OP
 
+### RandomChests:
+`/hga randomchests <arena> <min-chests> <max-chests> <bonus-chest-chance>`   
+Used to enable a random chest spawning to your arena. Plugin will choose random number of chests to create between min and max value. Bonus % chance to spawn barrel which will contain bonus items.
+**Permission**: `hg.admin.command.randomchests`   
+**Default**: OP 
+
+### AddChest:
+`/hga addchest`  
+Used to add a new chest spawn point.      
+**Permission**: `hg.admin.command.addchest`  
+**Default**: OP
+
 ### ChestRefill:
 `/hga chestrefill <arena> <time=seconds>`   
 Used to add a chest refill time to your arena. The time will equal the remaining time left in your game (in increments of 30) that chests in your arena will refill. If you would like to cancel this, set time to 0.   
