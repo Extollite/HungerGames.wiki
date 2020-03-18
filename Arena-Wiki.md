@@ -5,6 +5,7 @@
 1) Build your arena to your liking, decorate it, make it nice.   
 2) Place some chests around your arena (These chests will randomly fill up when the game starts)   
 2b) If you so choose, you can place bonus chests around your arena. These chests have a separate loot table which you can add special items. Bonus chests are trapped chests, shulker boxes and barrels.   
+2c) If you want you can enable random chest generating with `/hga randomchests` command and then add chest locations with `/hga addchest`.
 3) Run the command `/hga wand` to give yourself the selector wand   
 4) Right click holding the wand, on the top block in the corner of your arena   
 5) Left click holding the wand, on the opposing corner of your arena at the lowest point (a few blocks below the ground is ok)   
