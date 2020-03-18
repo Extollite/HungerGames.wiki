@@ -1,7 +1,7 @@
 # __ARENA SETUP__
 
 ### How to setup an arena:
-   
+**IMPORTANT!** Every arena needs to be in own world for rollback system to work.   
 1) Build your arena to your liking, decorate it, make it nice.   
 2) Place some chests around your arena (These chests will randomly fill up when the game starts)   
 2b) If you so choose, you can place bonus chests around your arena. These chests have a separate loot table which you can add special items. Bonus chests are trapped chests, shulker boxes and barrels.   
