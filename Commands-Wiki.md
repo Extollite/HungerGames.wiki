@@ -96,6 +96,13 @@ As spawn point it will take block you looking at while executing command.
 **Permission**: `hg.admin.command.addchest`  
 **Default**: OP
 
+### AddChest:
+`/hga convertchests <arena-name>`  
+Convert all chests in arena world to spawn points.
+**Permission**: `hg.admin.command.convertchests`  
+**Default**: OP
+
+
 ### ChestRefill:
 `/hga chestrefill <arena> <time=seconds>`   
 Used to add a chest refill time to your arena. The time will equal the remaining time left in your game (in increments of 30) that chests in your arena will refill. If you would like to cancel this, set time to 0.   
