@@ -96,7 +96,7 @@ As spawn point it will take block you looking at while executing command.
 **Permission**: `hg.admin.command.addchest`  
 **Default**: OP
 
-### AddChest:
+### ConvertChests:
 `/hga convertchests <arena-name>`  
 Convert all chests in arena world to spawn points.
 **Permission**: `hg.admin.command.convertchests`  
