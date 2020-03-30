@@ -76,7 +76,7 @@ wand:
     - "&7Left-Click to set position 1"
     - "&7Right-Click to set position 2"
 
-#Kits
+#Global Kits
     kits:
       RedWarrior:
         name: "Red Warrior"
