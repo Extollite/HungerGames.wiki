@@ -92,7 +92,7 @@ wand:
         - "Red Leather Helmet, Red Leather Chestplate, Red Leather Leggings, Red Leather boots"
         - "Bow and 16 arrows"
         - "Diamond Pickaxe Efficiency I"
-        - 
+        - "Speed for 6 seconds"
         inventory:
         - "DIAMOND_PICKAXE 1 enchant:efficiency:1"
         - "BOW 1"
