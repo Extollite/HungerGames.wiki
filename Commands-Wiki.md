@@ -17,6 +17,12 @@ You can leave your current game arena
 **Permission**: `hg.command.leave`  
 **Default**: All players
 
+### Kit:
+`/hg kit`  
+You can choose your starter kit  
+**Permission**: `hg.command.kit`  
+**Default**: All players
+
 ### Spectate:
 `/hg spectate <arena>`   
 You can enter an arena and watch the other players without interrupting them.   
