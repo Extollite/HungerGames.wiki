@@ -149,5 +149,25 @@ arenas:
           x: 60
           y: 79
           z: -50
-
+#Custom Arena Kits
+    kits:
+      RedWarrior:
+        name: "Red Warrior"
+        permission: null
+        helmet: "LEATHER_HELMET color:red"
+        chestplate: "LEATHER_CHESTPLATE color:red"
+        leggings: "LEATHER_LEGGINGS color:red"
+        boots: "LEATHER_BOOTS color:red"
+        # Effect_Name:Duration(Sec*20):Amplifier
+        effects: 
+        - "SPEED:120:2"
+        menu-content:
+        - "Red Leather Helmet, Red Leather Chestplate, Red Leather Leggings, Red Leather boots"
+        - "Bow and 16 arrows"
+        - "Diamond Pickaxe Efficiency I"
+        - "Speed for 6 seconds"
+        inventory:
+        - "DIAMOND_PICKAXE 1 enchant:efficiency:1"
+        - "BOW 1"
+        - "ARROW 16"
 ```
